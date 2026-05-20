@@ -1,0 +1,185 @@
+/* Core Configurations & Global Variables */
+:root {
+    --bg-dark-primary: #0a0b10;
+    --bg-dark-secondary: #12131a;
+    --bg-card: #1c1d26;
+    --neon-accent: #00ffcc;
+    --text-primary: #ffffff;
+    --text-secondary: #a0aec0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark-primary);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fixed Layout Navigation Controls */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background-color: rgba(10, 11, 16, 0.95);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--neon-accent);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+    color: var(--neon-accent);
+}
+
+/* Standardized Section Constraints */
+.section-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 90px 24px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.accent-line {
+    width: 50px;
+    height: 4px;
+    background-color: var(--neon-accent);
+    margin: 0 auto 45px auto;
+    border-radius: 2px;
+}
+
+/* Profile Welcome Header Styles */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #161925 0%, #0a0b10 100%);
+}
+
+.hero-content h3 {
+    color: var(--neon-accent);
+    font-size: 1.2rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    color: var(--text-secondary);
+    font-size: 1.15rem;
+    max-width: 650px;
+    margin: 0 auto 36px auto;
+    line-height: 1.6;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    color: var(--neon-accent);
+    border: 2px solid var(--neon-accent);
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.cta-btn:hover {
+    background-color: var(--neon-accent);
+    color: var(--bg-dark-primary);
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+    transform: translateY(-2px);
+}
+
+.about-section { background-color: var(--bg-dark-secondary); }
+.about-section p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.75;
+}
+
+/* Projects Grid Layout */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+.project-card {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    text-align: left;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 255, 204, 0.3);
+}
+
+.card-body { padding: 24px; }
+.card-body h3 { margin-top: 0; font-size: 1.3rem; margin-bottom: 12px; }
+.card-body p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; margin-bottom: 20px; }
+
+.tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.badge { background-color: rgba(0, 255, 204, 0.08); color: var(--neon-accent); padding: 4px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 600; }
+.link-row { margin-top: 12px; }
+.repo-link { color: var(--neon-accent); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+.repo-link:hover { text-decoration: underline; }
+
+/* Skills Section Grid */
+.skills-section { background-color: var(--bg-dark-secondary); }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+.skill-item { background-color: var(--bg-card); padding: 18px 12px; border-radius: 8px; font-weight: 500; text-align: center; border: 1px solid rgba(255, 255, 255, 0.02); }
+
+.contact-box p { font-size: 1.05rem; margin: 12px 0; color: var(--text-secondary); }
+.contact-box a { color: var(--neon-accent); text-decoration: none; font-weight: 500; }
+.contact-box a:hover { text-decoration: underline; }
+
+.main-footer { text-align: center; padding: 24px; background-color: var(--bg-dark-secondary); color: var(--text-secondary); font-size: 0.85rem; border-top: 1px solid rgba(255, 255, 255, 0.04); }
